@@ -4,44 +4,24 @@
   "iso": "LU",
   "name": "Luxembourg"
  },
- "at": "2026-12-05T02:39:16Z",
+ "at": "2026-12-05T02:41:12Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 60151,
+ "count": 14628,
  "parts": [
   {
    "file": "places/part-0001.json",
-   "count": 11641,
-   "bytes": 900267
+   "count": 11780,
+   "bytes": 900312
   },
   {
    "file": "places/part-0002.json",
-   "count": 11756,
-   "bytes": 900303
-  },
-  {
-   "file": "places/part-0003.json",
-   "count": 11698,
-   "bytes": 900277
-  },
-  {
-   "file": "places/part-0004.json",
-   "count": 11893,
-   "bytes": 900239
-  },
-  {
-   "file": "places/part-0005.json",
-   "count": 12090,
-   "bytes": 900241
-  },
-  {
-   "file": "places/part-0006.json",
-   "count": 1073,
-   "bytes": 79796
+   "count": 2848,
+   "bytes": 217727
   }
  ],
- "bytes": 4581123,
+ "bytes": 1118039,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "repository": "civic-perks-osm-lu",

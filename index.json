@@ -4,7 +4,7 @@
   "iso": "LU",
   "name": "Luxembourg"
  },
- "at": "2026-12-05T02:41:12Z",
+ "at": "2026-12-05T03:01:12Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
@@ -12,13 +12,13 @@
  "parts": [
   {
    "file": "places/part-0001.json",
-   "count": 11780,
-   "bytes": 900312
+   "count": 11772,
+   "bytes": 899744
   },
   {
    "file": "places/part-0002.json",
-   "count": 2848,
-   "bytes": 217727
+   "count": 2856,
+   "bytes": 218295
   }
  ],
  "bytes": 1118039,

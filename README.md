@@ -4,7 +4,7 @@ The named places of **Luxembourg** (LU), cut so a map can read
 one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id, the point, the
 name and the one tag pair that draws the place's icon.
 
-- 60,151 places in 5 part(s) of this repository
+- 60,151 places in 6 part(s) of this repository
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
